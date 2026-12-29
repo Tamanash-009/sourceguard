@@ -2,11 +2,17 @@
 
 **A local-first checklist for reviewing the sources behind every claim in a document.**
 
+**[Open the live SourceGuard app](https://sourceguard-kappa.vercel.app/)** · [Test evidence](docs/test-evidence.md)
+
 You type each claim. You link the source that is supposed to back it. You attach the evidence by hand: a URL, a quote, a screenshot, a page number. SourceGuard flags the claims with no source, the claims whose sources disagree, and the claims where nobody attached anything. Then it exports a report that says plainly what is backed and what is not.
 
 It does not verify anything. There is no model, no link checking, no source scoring, and no setting that turns any of that on. It records and exposes; it does not pretend to verify.
 
+## App preview
+
 ![The SourceGuard workspace with a sample review open](screenshots/03-workspace-overview.png)
+
+*Actual workspace screenshot using a fictional eight-claim review.*
 
 - **Stack:** Next.js 16 App Router, React 19, TypeScript strict, static export
 - **Where it runs:** entirely in the browser. No backend, no database server, no API keys, no paid services, no third-party scripts
@@ -25,6 +31,23 @@ Every draft that carries numbers has the same failure at the end: three sentence
 - A **spreadsheet** holds the same rows, but it will not flag a gap, and it will not tell the next person what is still open.
 
 SourceGuard takes the least glamorous position available: it is a ledger. The reviewer is the only source of judgement in the app. What SourceGuard adds is structure, arithmetic and an honest export.
+
+## Who it is for
+
+| Audience | What to do with SourceGuard |
+| --- | --- |
+| Students and researchers | Trace claims in an assignment or literature review to manually checked passages and page numbers. |
+| Editors, writers and analysts | Identify unsupported statements, contradictory sources and gaps before a draft is published. |
+| Reviewers and project teams | Hand over an explicit ledger of evidence, decisions and unresolved questions. |
+
+## Try a complete review
+
+1. Open the live app and choose the synthetic sample or create a new review.
+2. Add a claim and its source record, then attach a quote, locator or file evidence.
+3. Mark whether each source supports, conflicts with or is unclear about the claim after you inspect it yourself.
+4. Review the automatically calculated record gaps; record a decision and export Markdown, CSV or JSON for review or backup.
+
+SourceGuard flags what is missing from the ledger. It does not visit sources, determine source credibility or verify whether a claim is true.
 
 ## What it does
 
@@ -98,7 +121,7 @@ Also captured: [filtered view](screenshots/06-filter-no-source.png), [method pag
 
 ## Architecture
 
-![Architecture diagram](docs/architecture.svg)
+![SourceGuard architecture: routes, state, domain rules, storage and exports](docs/architecture.png)
 
 Rendered: [`docs/architecture.png`](docs/architecture.png). Source: [`docs/architecture.svg`](docs/architecture.svg).
 
