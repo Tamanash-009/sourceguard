@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> sourceguard@1.0.0 test
+> vitest run
+
+
+ RUN  v4.1.12 sourceguard/
+
+
+ Test Files  8 passed (8)
+      Tests  68 passed (68)
+   Start at  09:37:56
+   Duration  37.45s (transform 10.37s, setup 8.56s, import 17.10s, tests 16.80s, environment 22.69s)
+

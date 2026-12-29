@@ -1,0 +1,35 @@
+{
+  "name": "sourceguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first source and evidence checklist for claim-by-claim citation review.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/build-shell.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "serve": "node scripts/serve.mjs out"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "1.56.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.0",
+    "@testing-library/user-event": "14.6.1",
+    "@types/node": "22.18.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.1",
+    "@vitejs/plugin-react": "5.0.4",
+    "fake-indexeddb": "6.2.2",
+    "jsdom": "27.4.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}
