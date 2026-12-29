@@ -12,7 +12,7 @@ It does not verify anything. There is no model, no link checking, no source scor
 - **Where it runs:** entirely in the browser. No backend, no database server, no API keys, no paid services, no third-party scripts
 - **Storage:** IndexedDB in your own browser. Installable PWA that reloads offline
 - **Verified recovery tests:** 68/68 unit/component tests and 18/18 browser tests, including five axe scans (no serious/critical flagged), strict typecheck, production build and npm audit (0 known advisories at check). [Actual test output](docs/test-output)
-- **Status:** recovered and revalidated source release. [GitHub repository](https://github.com/Tamanash-009/sourceguard). Live hosting verification pending.
+- **Live demo:** [Open SourceGuard](https://sourceguard-kappa.vercel.app/) · [GitHub repository](https://github.com/Tamanash-009/sourceguard). Recovered and independently revalidated source release.
 
 ---
 
@@ -186,7 +186,7 @@ No real document, dataset, person or organisation is used anywhere in this repos
 
 ## Known limitations and what is unverified
 
-- **Deployment verification.** The source release uses static export. The public production URL and live verification will be recorded after the hosting platform confirms deployment.
+- **Deployment verification.** [Public production](https://sourceguard-kappa.vercel.app/) was confirmed READY, signed-out HTTPS returned all 38 service-worker shell paths successfully, and the live browser loaded the synthetic eight-claim review, rendered its evidence report, downloaded the Markdown file and retained the review after reload. Offline mode was independently exercised against the production export locally; actual network-off mode was not simulated on the hosted origin.
 - **No import from a document.** Claims are typed or pasted one at a time. A bulk paste is not implemented.
 - **No cross-device sync.** By design, but it means the project JSON is the only way to move a review.
 - **Attachment previews are lossy.** Images are downscaled; PDFs and text files are recorded by name, size and hash with no preview.
